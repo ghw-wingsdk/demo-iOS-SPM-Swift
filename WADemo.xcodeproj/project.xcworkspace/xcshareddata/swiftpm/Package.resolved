@@ -1,0 +1,42 @@
+{
+  "originHash" : "f92e9c639520efc253c317de606adc4c8fae141ed21722231affcbb0ea20c939",
+  "pins" : [
+    {
+      "identity" : "waadmobimpl_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "http://repo.wingsdk.cn:8082/r/WAAdmobImpl_spm.git",
+      "state" : {
+        "revision" : "1e5242aa56dd1c52c537335ee56d7127d09b24de",
+        "version" : "4.7.0"
+      }
+    },
+    {
+      "identity" : "waghglimpl_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "http://repo.wingsdk.cn:8082/r/WAGhglImpl_spm.git",
+      "state" : {
+        "revision" : "83cc8c182f05556ed1b36278e10351495b850f83",
+        "version" : "4.4.0"
+      }
+    },
+    {
+      "identity" : "waghgpimpl_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "http://repo.wingsdk.cn:8082/r/WAGhgpImpl_spm.git",
+      "state" : {
+        "revision" : "fda477c762797afa028a490f4214cbda7c334deb",
+        "version" : "4.5.0"
+      }
+    },
+    {
+      "identity" : "wingsdkios_spm",
+      "kind" : "remoteSourceControl",
+      "location" : "http://repo.wingsdk.cn:8082/r/wingsdkios_spm.git",
+      "state" : {
+        "revision" : "65876fbe0bfbe0071c38d08d749e1f53f251b9a4",
+        "version" : "4.11.0"
+      }
+    }
+  ],
+  "version" : 3
+}
