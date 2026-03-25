@@ -320,7 +320,7 @@
 		B27ED32B2A17196E00DB1772 = {
 			isa = PBXGroup;
 			children = (
-				B2B5988F2F611D960095A550 /* wingsdkResources_4.11.0 */,
+				B2B5988F2F611D960095A550 /* wingsdkResources_4.11.3 */,
 				B2ABFE002E2F867A00894F67 /* admob&webResources */,
 				B26B633B2A6A1A51007C46DB /* WADemo-Bridging-Header.h */,
 				B26B63392A6A1A29007C46DB /* File.swift */,
@@ -555,7 +555,7 @@
 			path = localizable;
 			sourceTree = "<group>";
 		};
-		B2B5988F2F611D960095A550 /* wingsdkResources_4.11.0 */ = {
+		B2B5988F2F611D960095A550 /* wingsdkResources_4.11.3 */ = {
 			isa = PBXGroup;
 			children = (
 				B2B598822F611D960095A550 /* localizable */,
@@ -572,7 +572,7 @@
 				B2B5988D2F611D960095A550 /* wa_sdk_track_config.plist */,
 				B2B5988E2F611D960095A550 /* WASDK-Resource.bundle */,
 			);
-			path = wingsdkResources_4.11.0;
+			path = wingsdkResources_4.11.3;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
